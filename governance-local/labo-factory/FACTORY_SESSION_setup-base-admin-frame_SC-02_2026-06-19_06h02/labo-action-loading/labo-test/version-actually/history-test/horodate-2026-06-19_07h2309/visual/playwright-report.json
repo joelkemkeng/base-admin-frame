@@ -1,0 +1,286 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/app/node_modules/.bin/playwright",
+      "test",
+      "--config=playwright.config.ts"
+    ],
+    "configFile": "/app/playwright.config.ts",
+    "rootDir": "/app/tests/visual",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/app/governance-local/labo-factory/FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02/labo-action-loading/labo-test/version-actually/history-test/horodate-2026-06-19_07h2309/visual/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "desktop-1440",
+        "name": "desktop-1440",
+        "testDir": "/app/tests/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/app/governance-local/labo-factory/FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02/labo-action-loading/labo-test/version-actually/history-test/horodate-2026-06-19_07h2309/visual/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "tablet-1024",
+        "name": "tablet-1024",
+        "testDir": "/app/tests/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/app/governance-local/labo-factory/FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02/labo-action-loading/labo-test/version-actually/history-test/horodate-2026-06-19_07h2309/visual/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "mobile-390",
+        "name": "mobile-390",
+        "testDir": "/app/tests/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/app/governance-local/labo-factory/FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02/labo-action-loading/labo-test/version-actually/history-test/horodate-2026-06-19_07h2309/visual/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "tiny-320",
+        "name": "tiny-320",
+        "testDir": "/app/tests/visual",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "governance-local/labo-factory/FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02/labo-action-loading/labo-test/version-actually/history-test/horodate-2026-06-19_07h2309/visual/playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "governance-local/labo-factory/FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02/labo-action-loading/labo-test/version-actually/history-test/horodate-2026-06-19_07h2309/visual/playwright-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.0",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "visual-admin.spec.ts",
+      "file": "visual-admin.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "agent visual admin journey",
+          "file": "visual-admin.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
+            {
+              "title": "navigates every admin interface without visual regressions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-1440",
+                  "projectName": "desktop-1440",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9899,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-19T07:23:21.872Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "01f299cdfe11ec478f89-3d72d1fc902e47ed09f8",
+              "file": "visual-admin.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "navigates every admin interface without visual regressions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tablet-1024",
+                  "projectName": "tablet-1024",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 12326,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-19T07:23:21.852Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "01f299cdfe11ec478f89-307acfc9fb9dcbfc5f1a",
+              "file": "visual-admin.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "navigates every admin interface without visual regressions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-390",
+                  "projectName": "mobile-390",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 20856,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-19T07:23:21.857Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "01f299cdfe11ec478f89-00b6b85032aba3386e09",
+              "file": "visual-admin.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "navigates every admin interface without visual regressions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "tiny-320",
+                  "projectName": "tiny-320",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 22840,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-19T07:23:21.898Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "01f299cdfe11ec478f89-04e014c790c7eb82e30d",
+              "file": "visual-admin.spec.ts",
+              "line": 61,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-19T07:23:21.057Z",
+    "duration": 24604.813,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

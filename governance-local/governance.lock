@@ -1,0 +1,5 @@
+# Référence au central + version épinglée (cf. 03-RESOLUTION, 09-DISTRIBUTION)
+# central_path : chemin RELATIF au dossier de ce governance.lock.
+central_path: "../../ROOT_GOUVERNANCE/governance"
+governance_version: "1.7.4"
+profiles: [react]
