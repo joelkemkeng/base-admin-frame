@@ -4,7 +4,7 @@
 - **Regime :** strict
 - **Lieu de traitement :** `System_root/base-admin-frame/governance-local` (mono-projet)
 - **Demarre le :** 2026-06-19 06h02
-- **Phase courante :** clôture
+- **Phase courante :** termine
 
 ## Decisions de routage
 - **Session :** nouvelle session.
@@ -18,7 +18,7 @@
 - [x] PHASE 0 - Routage
 - [x] PHASE 1 - Preparation (produit action-plan-todo)
 - [x] PHASE 2 - Boucle dev (par step)
-- [ ] PHASE 3 - Cloture (review finale, document, capitalise) - en cours
+- [x] PHASE 3 - Cloture (review finale, document, capitalise)
 
 ## Gate PHASE 0
 - [x] Setup confirme comme nouveau projet.
@@ -42,4 +42,5 @@
 - 2026-06-19 09h24 - Run final de reference : `history-test/horodate-2026-06-19_07h2309/visual/`, incluant le garde-fou Docker du script `test:visual`.
 - 2026-06-19 09h24 - Git initialise sur `main`; commit de reference en attente d'une demande explicite de l'humain.
 - 2026-06-19 09h31 - Commit de reference et push GitHub demandes par l'humain.
+- 2026-06-19 09h39 - Cycle `SC-02 - SETUP PROJET` cloture; prochaine demande devra ouvrir/routage une nouvelle action.
 

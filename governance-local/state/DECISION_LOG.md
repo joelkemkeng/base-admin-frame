@@ -69,3 +69,9 @@
 - **Contexte :** l'humain a fourni la séquence GitHub `git add`, `git commit`, `remote add origin`, `git push -u origin main`.
 - **Remplace :** l'état "commit de référence en attente".
 - **Raison :** établir le premier point d'historique Git et connecter le dépôt local au dépôt GitHub cible.
+
+## DEC-012 - 2026-06-19
+- **Décision :** clôturer le cycle `SC-02 - SETUP PROJET`.
+- **Contexte :** l'humain a demandé explicitement de clôturer ce cycle pour passer à une autre action.
+- **Remplace :** l'état "SC-02 en phase de clôture".
+- **Raison :** tous les gates demandés sont passés, le commit de référence `44cb5d1` est poussé sur `origin/main`, et le projet peut entrer dans une nouvelle action.

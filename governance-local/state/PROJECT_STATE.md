@@ -5,8 +5,9 @@
 - **Version gouvernance épinglée :** 1.7.4
 - **Central référencé :** `../../ROOT_GOUVERNANCE/governance`
 - **Profils actifs :** `react`
-- **Session active :** `FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02`
-- **Scénario actif :** `SC-02 - SETUP PROJET`
+- **Session active :** aucune
+- **Dernière session clôturée :** `FACTORY_SESSION_setup-base-admin-frame_SC-02_2026-06-19_06h02`
+- **Dernier scénario clôturé :** `SC-02 - SETUP PROJET`
 - **Régime actif :** strict
 
 ## Objectif principal
@@ -27,6 +28,8 @@ et retours utilisateur.
 - Le dépôt Git local est initialisé sur la branche `main`.
 - L'identité Git détectée est `joelkemkeng <joelkemkeng@gmail.com>`.
 - Le remote cible demandé est `https://github.com/joelkemkeng/base-admin-frame.git`.
+- Le commit de référence `44cb5d1` est poussé sur `origin/main`.
+- Le cycle `SC-02 - SETUP PROJET` est clôturé.
 
 ## Décisions actées
 
@@ -40,6 +43,7 @@ et retours utilisateur.
   explicite de l'humain.
 - Les audits visuels automatisés doivent passer par `docker compose run --rm visual`.
 - Le commit de référence et la publication vers GitHub ont été demandés explicitement par l'humain.
+- La clôture du cycle `SC-02` a été demandée explicitement par l'humain le 2026-06-19.
 
 ## Hypothèses en cours
 
